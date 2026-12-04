@@ -25,6 +25,9 @@ an annotated git tag (`phase-0` ... `phase-4`) with these notes.
 - **Terms and privacy:** Terms of Service are out of draft and now grant Bear
   Watch a license to redistribute posted photos; a new Privacy Policy covers
   what we keep (provider account ID, nickname, posts) and what we don't.
+- **Umami analytics:** cookieless page views from the self-hosted instance at
+  `analytics.bigolbearstudios.com`, counted only on the production hostname.
+  CSP and Privacy Policy updated to match.
 - **Production photos on R2:** prod now stores new photos in the shared
   `bearwatch-photos` bucket (at the root; dev uses `development/`).
 - **Bulletins:** house notices after every 10th post in Global and Following,

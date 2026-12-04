@@ -107,7 +107,9 @@ function PrivacyText() {
         nearby bears first in the Global feed. It's never saved.
       </p>
       <p>
-        <b>Tracking.</b> The only cookie is the one that keeps you signed in. There are no analytics or ad trackers.
+        <b>Tracking.</b> The only cookie is the one that keeps you signed in. There are no ad trackers. We count
+        visits with Umami, which we run ourselves: it uses no cookies, doesn't identify you, and the data stays
+        with us.
       </p>
       <p>
         Like any website, our servers keep short-lived technical logs (such as IP addresses and pages requested) to
@@ -129,7 +131,7 @@ function PrivacyText() {
         <a href={CONTACT_URL} target="_blank" rel="noreferrer">contact us</a>.
       </p>
       <p>Bear Watch is not meant for children under 13.</p>
-      <p className="updated">Last updated: November 19, 2026</p>
+      <p className="updated">Last updated: December 4, 2026</p>
     </>
   )
 }
