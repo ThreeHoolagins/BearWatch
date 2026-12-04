@@ -5,13 +5,14 @@
 
 	# Security headers for everything Caddy serves (Rails adds its own HSTS too).
 	# Photos load from R2_PUBLIC_URL; the SSO form POST redirects to Google/GitHub,
-	# and browsers check that redirect against form-action.
+	# and browsers check that redirect against form-action. The Umami analytics
+	# script loads from, and reports to, analytics.bigolbearstudios.com.
 	header {
 		Strict-Transport-Security "max-age=31536000; includeSubDomains"
 		X-Content-Type-Options "nosniff"
 		Referrer-Policy "strict-origin-when-cross-origin"
 		Permissions-Policy "geolocation=(self), camera=(), microphone=(), payment=()"
-		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: {$R2_PUBLIC_URL}; font-src 'self'; connect-src 'self'; form-action 'self' https://accounts.google.com https://github.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
+		Content-Security-Policy "default-src 'self'; script-src 'self' https://analytics.bigolbearstudios.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: {$R2_PUBLIC_URL}; font-src 'self'; connect-src 'self' https://analytics.bigolbearstudios.com; form-action 'self' https://accounts.google.com https://github.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
 		-Server
 	}
 
